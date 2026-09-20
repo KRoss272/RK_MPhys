@@ -1,0 +1,26 @@
+The lattice and path integral framework -> :
+1D, NRQM
+	
+[X, P] = i, H = P^2/2m + V(x)
+
+In this simple system we want the energy eigenvalues and the corresponding wavefunctions
+
+corr. function ->  X|x'> = x'|x'> x is real 
+so the corr is then C(x', x'', tau)  = <x'| e^{-Htau}|x''>
+
+To actually interpret this we need to insert complete states that eigenvalues of H i.e |E_n> 
+
+The wave function is defined as the overlap between <x| and |E_n> - > 
+
+Lattice spacing comes from breaking time evolution into small steps delta tau
+
+particle can go at a timestep to any x1 to any x2 etc eventually exploring all possible paths through the lattice from tau = 0 to tau = tau
+
+Making delta tau small now allows to pretend that the operators in the exponentials can commute because the commutation relation is O(delta tau^2) 
+
+When we act some <x_n| we can get something that looks like e^L which is some tiny contribution to the action 
+
+S = sum_i N-1 L delta tau
+
+Path integrals solve the operator problem
+
